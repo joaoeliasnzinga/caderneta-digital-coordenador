@@ -56,14 +56,13 @@ A issue #9 (esqueleto da aplicação) fica para a Sprint 3.
 - O que podemos melhorar: registar os eventos no próprio dia e pedir sempre a revisão a um colega.
 - Melhoria para a Sprint 3: abrir um Pull Request por issue no próprio dia da alteração, garantir pelo menos uma revisão cruzada por membro antes do merge e iniciar a implementação do produto mínimo logo nos primeiros dias.
 
-## Medidas de fluxo (valores em 3/12/2026)
+## Medidas de fluxo (valores em 28/11/2026)
 
 | Medida | Valor |
 |---|---|
 | Trabalho em curso (máximo atingido) | 4 itens em curso em simultâneo (#6, #7, #8 e #10) |
 | Débito (itens concluídos na sprint) | 0 |
-| Idade do item mais antigo ainda em curso | 4 dias (issues abertas a 29/11) |
-| Tempo de ciclo de três issues concluídas | Não aplicável: nenhuma issue da sprint foi concluída |
+| Idade do item mais antigo ainda em curso | 4 dias (issues abertas a 29/11) ||
 ## Etiqueta
 
 `sprint-2`: [criar depois do fecho, em Releases]
