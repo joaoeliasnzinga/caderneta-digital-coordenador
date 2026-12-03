@@ -64,12 +64,10 @@ Nesta sprint o trabalho foi feito por um único membro, [O MEU NOME]. Os restant
 
 | Medida | Valor |
 |---|---|
-| Trabalho em curso (máximo atingido) | [contar no quadro] |
-| Débito (itens concluídos na sprint) | [contar a coluna Concluído] |
-| Idade do item mais antigo ainda em curso | [dias desde que entrou em Em curso] |
-
-Interpretação: [uma ou duas frases, por exemplo: «Concluímos poucos itens porque começámos o quadro tarde; na Sprint 2 vamos manter no máximo 3 itens em curso.»]
+| Trabalho em curso (máximo atingido) | 7 itens em curso em simultâneo|
+| Débito (itens concluídos na sprint) | 0 |
+| Idade do item mais antigo ainda em curso | 4 dias (issues abertas a 29/11) ||
 
 ## Etiqueta
 
-`sprint-1` criada no último commit da sprint a 27/11.
+`sprint-1` criada no último commit da sprint a 24/11.
