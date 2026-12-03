@@ -64,9 +64,6 @@ A issue #9 (esqueleto da aplicação) fica para a Sprint 3.
 | Débito (itens concluídos na sprint) | 0 |
 | Idade do item mais antigo ainda em curso | 4 dias (issues abertas a 29/11) |
 | Tempo de ciclo de três issues concluídas | Não aplicável: nenhuma issue da sprint foi concluída |
-
-Interpretação: nenhuma issue da Sprint 2 foi concluída dentro do período, porque o quadro só ficou configurado a 29 de Novembro. Na Sprint 3 vamos limitar o trabalho em curso a 3 itens e mover os cartões a cada dia.
-
 ## Etiqueta
 
 `sprint-2`: [criar depois do fecho, em Releases]
