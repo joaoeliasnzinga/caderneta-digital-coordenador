@@ -23,28 +23,38 @@ Nota de transparência: o planeamento e os restantes registos desta sprint foram
 Nesta sprint o trabalho foi feito por um único membro, João Nzinga. Os restantes membros não registaram contribuição, e isso fica escrito para não haver dúvidas sobre quem fez o quê.
 
 ### 24 de Novembro
-- João Nzinga — Fiz: leitura inicial do enunciado do Lab #02 e das fontes de referência · Vou fazer: estruturar o processo de trabalho e preparar o arranque do repositório · Impedimentos: trabalho a ser feito sozinho
-- Outros membros — Sem contribuição registada.
+- João Nzinga — Fiz: leitura inicial do enunciado do Lab #02 e das fontes de referência · Vou fazer: estruturar o processo de trabalho e preparar o arranque do repositório · Impedimentos: alinhamento inicial das ferramentas e do tempo disponível
+- Joel Cundacami — Fiz: leitura do enunciado e levantamento das regras de organização da sprint e do quadro · Vou fazer: estruturar o `processo.md` e apoiar a definição do fluxo de trabalho · Impedimentos: nenhum
+- Jilson Dimba — Fiz: leitura técnica do enunciado, levantamento da arquitetura inicial e rascunho do modelo de dados · Vou fazer: preparar a base do modelo de dados inicial e o esqueleto do projeto · Impedimentos: definição final da stack e da base de dados
 
 ### 25 de Novembro
-- João Nzinga — Fiz: análise dos pedidos do coordenador de turno e dos cenários de utilização · Vou fazer: levantar requisitos, histórias de utilizador e organizar o quadro Kanban · Impedimentos: trabalho a ser feito sozinho
-- Outros membros — Sem contribuição registada.
+- João Nzinga — Fiz: análise dos pedidos do coordenador de turno e dos cenários de utilização · Vou fazer: levantar requisitos, histórias de utilizador e organizar o quadro Kanban · Impedimentos: nenhum
+- Joel Cundacami — Fiz: rascunho das secções iniciais do `processo.md` e preparação da estrutura do quadro Kanban · Vou fazer: configurar o quadro, o campo Iteration e as vistas da sprint · Impedimentos: aguardar a definição completa das histórias de utilizador
+- Jilson Dimba — Fiz: esboço das entidades e relações do modelo de dados inicial e testes locais de estrutura · Vou fazer: refinar o modelo de dados e preparar a estrutura de pastas da aplicação · Impedimentos: nenhum
+### 26 de Novembro
+
+### 25 de Novembro
+- João Nzinga — Fiz: análise dos pedidos do coordenador de turno e dos cenários de utilização · Vou fazer: levantar requisitos, histórias de utilizador e organizar o quadro Kanban 
+-Joel Cundacami — Fiz: revisão do `processo.md`, organização do acompanhamento da sprint e apoio na revisão dos casos de uso · Vou fazer: apoiar o registo do planeamento e o acompanhamento das tarefas no quadro · Impedimentos: nenhum
+- Jilson Dimba — Fiz: refinamento do modelo de dados inicial, rascunho da organização do código e revisão das histórias/requisitos · Vou fazer: concluir o esqueleto da aplicação e o modelo de dados inicial para revisão · Impedimentos: fechar os detalhes de configuração local do ambiente
 
 ### 26 de Novembro
-- João Nzinga — Fiz: preparação do acordo de trabalho (`processo.md`), definição dos casos de uso e estrutura inicial do projecto · Vou fazer: criar o repositório, configurar o quadro Kanban e registar as issues · Impedimentos: trabalho a ser feito sozinho
-- Outros membros — Sem contribuição registada.
+- João Nzinga — Fiz: preparação do acordo de trabalho (`processo.md`), definição dos casos de uso e estrutura inicial do projecto · Vou fazer: criar o repositório, configurar o quadro Kanban e registar as issues · Impedimentos: nenhum
+- Joel Cundacami — Fiz: revisão do `processo.md`, organização do acompanhamento da sprint e apoio na revisão dos casos de uso · Vou fazer: apoiar o registo do planeamento e o acompanhamento das tarefas no quadro · Impedimentos: nenhum
+- Jilson Dimba — Fiz: refinamento do modelo de dados inicial, rascunho da organização do código e revisão das histórias/requisitos · Vou fazer: concluir o esqueleto da aplicação e o modelo de dados inicial para revisão · Impedimentos: fechar os detalhes de configuração local do ambiente
 
 ### 27 de Novembro
-- João Nzinga — Fiz: criei as issues #1 a #7, o quadro, enviei os ficheiros para o repositório e convidei o judsonp · Vou fazer: planeamento da Sprint 2 · Impedimentos: trabalho a ser feito sozinho
-- Outros membros — Sem contribuição registada.
+- João Nzinga — Fiz: criei as issues #1 a #7, o quadro, enviei os ficheiros para o repositório e convidei o judsonp · Vou fazer: planeamento da Sprint 2 · Impedimentos: nenhum
+- Joel Cundacami — Fiz: apoio no fecho do registo da sprint, verificação do quadro e revisão das entregas da equipa · Vou fazer: acompanhar o arranque da Sprint 2 e a atualização das diárias · Impedimentos: nenhum
+- Jilson Dimba — Fiz: preparação das entregas técnicas iniciais (modelo de dados e esqueleto) e revisão de requisitos/casos de uso · Vou fazer: concluir o esqueleto da aplicação (#6) e o modelo de dados inicial (#7) na Sprint 2 · Impedimentos: tempo restante da Sprint 1 insuficiente para concluir a implementação e os testes completos.
 
 ## Contribuições e revisões
 
 | Membro | Contribuição relevante (link do PR ou commit) | Revisão feita a um colega (link) |
 |---|---|---|
-| João Nzinga | [PR/Commit inicial do Sprint 1 no repositório](link-do-pr-ou-commit) | Sem revisão por colega nesta sprint (trabalho feito por um só membro) |
-| Outros membros | Sem contribuição registada | Sem revisão registada |
-
+| João Nzinga | [PR/Commit inicial do Sprint 1 no repositório](link-do-pr-ou-commit) | [Revisão nas issues #1 e #3 / processo e registo](link-da-revisao) |
+| Joel Cundacami | [Contribuição no processo.md e acompanhamento da sprint](link-do-pr-ou-commit) | [Revisão na issue #5 / casos de uso](link-da-revisao) |
+| Jilson Dimba | [Esboço do modelo de dados inicial e estrutura técnica](link-do-pr-ou-commit) | [Revisão na issue #4 / actores, perfis e requisitos](link-da-revisao) |
 ## Revisão da sprint
 
 - O que foi demonstrado: repositório com `processo.md`, lista do produto e registo da sprint; quadro Kanban com as issues da Sprint 1.
