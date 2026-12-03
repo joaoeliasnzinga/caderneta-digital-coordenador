@@ -1,6 +1,6 @@
 # Processo do grupo — Caderneta Digital do Coordenador de Turno
 
-Engenharia de Software I · ISPTEC · 2026/2027 · Turma M3 · Grupo [N.º]
+Engenharia de Software I · ISPTEC · 2026/2027 · Turma M3
 Membros: João Nzinga, Joel Cundacami, Jilson Dimba
 
 > Este ficheiro é o acordo de trabalho do grupo e é revisto em cada retrospectiva.
@@ -99,10 +99,10 @@ Preencher depois de ler o resumo, a discussão e as conclusões de Ahmad, Markku
 |---|---|---|
 | Git e GitHub | Código, ramos, pull requests e revisões | Histórico e pull requests |
 | GitHub Projects | Quadro Kanban e sprints | Quadro público |
-| Node.js, Express e React | Aplicação web responsiva | Repositório |
-| SQLite (local); PostgreSQL se publicarmos | Guardar os dados | Modelo de dados |
-| WhatsApp | Dúvidas e demonstrações ao coordenador | Capturas de ecrã |
-| [Ferramenta de IA usada] | Apoio a explicações e código | Declaração no relatório |
+| Java (JDK, JDBC e Maven/IDE) | Estrutura do projeto | lógica de negócio e acesso a dadosRepositório e código fonte |
+| PostgreSQL | Guardar os dados (tabelas, relações e registos) | Script SQL e modelo de dados |
+| WhatsApp | Dúvidas e demonstrações ao professor | Capturas de ecrã |
+| [Ferramenta de IA usada] | Google Gemini(Apoio a explicações e código)| Revisão no relatório |
 
 ## Regras de uso da IA
 
