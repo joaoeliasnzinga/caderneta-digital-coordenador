@@ -26,7 +26,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\## Planeamento
+ Planeamento
 
 
 
@@ -48,11 +48,11 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\## Reuniões diárias
+Reuniões diárias
 
 
 
-\### 2 de Dezembro
+2 de Dezembro
 
 \- João Nzinga — Fiz: fecho da análise da Sprint 2 e priorização do backlog para o arranque do produto mínimo · Vou fazer: associar as issues à iteração Sprint 3 no quadro e preparar a estrutura de utilizadores/perfis (#12) · Impedimentos: nenhum
 
@@ -62,7 +62,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\### 3 de Dezembro
+3 de Dezembro
 
 \- João Nzinga — Fiz: associação das issues ao campo Iteration (Sprint 3) e início da implementação dos perfis de acesso (#12) · Vou fazer: concluir o CRUD de utilizadores e rever o PR da issue #9 · Impedimentos: nenhum
 
@@ -72,7 +72,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\### 4 de Dezembro
+4 de Dezembro
 
 \- João Nzinga — Fiz: conclusão da gestão de utilizadores e perfis (#12) com submissão de PR e revisão do PR #9 · Vou fazer: validar a integração das primeiras funcionalidades na `main` e preparar os cenários de demonstração · Impedimentos: nenhum
 
@@ -82,7 +82,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\### 5 de Dezembro
+ 5 de Dezembro
 
 \- João Nzinga — Fiz: validação funcional dos módulos integrados e envio da demonstração ao coordenador de turno · Vou fazer: registar o retorno recebido e apoiar o fecho da Sprint 3 · Impedimentos: nenhum
 
@@ -92,7 +92,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\## Contribuições e revisões
+Contribuições e revisões
 
 
 
@@ -108,7 +108,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\## Revisão da sprint
+Revisão da sprint
 
 
 
@@ -120,7 +120,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\## Retrospectiva
+ Retrospectiva
 
 
 
@@ -132,7 +132,7 @@ Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e
 
 
 
-\## Medidas de fluxo (valores em 5/12/2026)
+ Medidas de fluxo (valores em 5/12/2026)
 
 
 
@@ -154,7 +154,6 @@ Interpretação: ao respeitar o limite máximo de itens em curso definido na ret
 
 
 
-\## Etiqueta
 
 
 
