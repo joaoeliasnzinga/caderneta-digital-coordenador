@@ -1,14 +1,10 @@
-\# Sprint 3
 
-
-
-Período: semanas simuladas 5 e 6 (2 a 5 de Dezembro de 2026, conforme o enunciado).
 
 Equipa: João Nzinga (Product Owner e Developer), Joel Cundacami (Scrum Master e Developer), Jilson Dimba (Developer).
 
 
 
-\## Ferramentas utilizadas
+ Ferramentas utilizadas
 
 
 
