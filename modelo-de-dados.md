@@ -2,17 +2,6 @@
 
 Base de dados SQLite. O ficheiro `sql/schema.sql` cria todas as tabelas e é a fonte deste documento.
 
-``
-    UTILIZADORES ||--o{ OCORRENCIAS : regista
-    TURMAS ||--o{ ALUNOS : contem
-    OCORRENCIAS ||--o{ OCORRENCIA_ALUNOS : envolve
-    ALUNOS ||--o{ OCORRENCIA_ALUNOS : participa
-    OCORRENCIAS ||--o{ MEDIDAS : origina
-    ALUNOS ||--o{ MEDIDAS : recebe
-    ALUNOS ||--o{ CONTACTOS : tem
-    ALUNOS ||--o{ REUNIOES : tem
-``
-
 | Tabela | Para quê | Requisitos |
 |---|---|---|
 | utilizadores | Contas e perfil (ADMIN, COORDENADOR, DIRECCAO); a palavra-passe guarda-se só como hash | RF01, RF02 |
