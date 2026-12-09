@@ -10,7 +10,7 @@
 | Encarregado de educação | Actor externo | É contactado e convocado; não usa a aplicação |
 | Professor / Funcionário | Actor externo | Pode ser testemunha ou interveniente; não usa a aplicação |
 
-## Requisitos funcionais
+Requisitos funcionais
 
 RF01 Autenticar por palavra-passe 
 · RF02 Gerir utilizadores e perfis 
