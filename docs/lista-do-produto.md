@@ -12,7 +12,21 @@
 
 ## Requisitos funcionais
 
-RF01 Autenticar por palavra-passe · RF02 Gerir utilizadores e perfis · RF03 Gerir turnos, cursos, classes e turmas · RF04 Registar e consultar alunos · RF05 Registar e associar encarregados · RF06 Registar ocorrências com descrição detalhada · RF07 Associar vários alunos a uma ocorrência · RF08 Registar testemunhas e intervenientes · RF09 Registar medidas e decisões · RF10 Acompanhar o cumprimento das medidas · RF11 Registar contactos com encarregados · RF12 Agendar reuniões · RF13 Enviar notificações e lembretes · RF14 Consultar o histórico individual do aluno · RF15 Gerar relatórios e indicadores.
+RF01 Autenticar por palavra-passe 
+· RF02 Gerir utilizadores e perfis 
+· RF03 Gerir turnos, cursos, classes e turmas 
+· RF04 Registar e consultar alunos
+· RF05 Registar e associar encarregados 
+· RF06 Registar ocorrências com descrição detalhada 
+· RF07 Associar vários alunos a uma ocorrência 
+· RF08 Registar testemunhas e intervenientes 
+· RF09 Registar medidas e decisões 
+· RF10 Acompanhar o cumprimento das medidas
+· RF11 Registar contactos com encarregados
+· RF12 Agendar reuniões
+· RF13 Enviar notificações e lembretes 
+· RF14 Consultar o histórico individual do aluno
+· RF15 Gerar relatórios e indicadores.
 
 ## Requisitos não funcionais
 
