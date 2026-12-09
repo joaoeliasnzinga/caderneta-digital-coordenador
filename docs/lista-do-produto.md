@@ -25,36 +25,42 @@ RF01 Autenticar por palavra-passe · RF02 Gerir utilizadores e perfis · RF03 Ge
 - RNF07 Desempenho: listas e pesquisas respondem em menos de 2 segundos com dados de demonstração.
 - RNF08 Manutenibilidade: código em ramos por issue, revisto por pares, com testes dos módulos principais.
 
-## Lista do produto ordenada (a ordem corresponde ao número da issue)
+## Tarefas técnicas (issues do quadro)
 
-As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem por ordem de prioridade; `produto-minimo` marca os cinco módulos obrigatórios.
+| Issue | Tarefa |
+|---|---|
+| #1 | Escrever a lista do produto e os requisitos |
+| #4 | Redigir processo.md |
+| #5 | Criar quadro GitHub Projects, campo Iteration e vistas |
+| #6 | Registar planeamento e reuniões diárias |
+| #7 | Levantar actores, perfis e requisitos |
+| #8 | Diagrama de casos de uso |
+| #9 | Esqueleto da aplicação (Java + SQLite) a correr localmente |
+| #10 | Modelo de dados inicial |
 
-| # | Item | Produto mínimo | Justificação |
+## Lista do produto ordenada (histórias de utilizador)
+
+Cada história tem uma issue com o código no título (por exemplo, «US01 Iniciar sessão com palavra-passe»). A etiqueta `produto-minimo` marca os cinco módulos obrigatórios.
+
+| Ordem | História | Produto mínimo | Justificação |
 |---|---|---|---|
-| 1 | Redigir processo.md (Parte I do laboratório) | Não | Sprint 1: base do projecto |
-| 2 | Criar quadro GitHub Projects, campo Iteration e vistas | Não | Sprint 1: base do projecto |
-| 3 | Registar planeamento e reuniões diárias da Sprint 1 | Não | Sprint 1: base do projecto |
-| 4 | Levantar actores, perfis e requisitos | Não | Sprint 1: base do projecto |
-| 5 | Diagrama de casos de uso | Não | Sprint 1: base do projecto |
-| 6 | Esqueleto da aplicação (Node/Express + React + SQLite) a correr localmente | Não | Sprint 1: base do projecto |
-| 7 | Modelo de dados inicial | Não | Sprint 1: base do projecto |
-| 8 | US01 Iniciar sessão com palavra-passe | Sim | Base de tudo; sem login não há perfis nem dados protegidos. |
-| 9 | US02 Acesso por perfil | Sim | Segurança mínima obrigatória; depende da US01. |
-| 10 | US03 Gerir turnos, cursos, classes e turmas | Sim | Os alunos precisam de uma turma antes de serem registados. |
-| 11 | US04 Registar alunos | Sim | Necessário para registar ocorrências. |
-| 12 | US05 Consultar e pesquisar alunos | Sim | Completa a gestão de alunos do produto mínimo. |
-| 13 | US06 Registar ocorrência | Sim | Núcleo do problema do coordenador. |
-| 14 | US07 Associar vários alunos a uma ocorrência | Sim | Exigido no produto mínimo e no primeiro cenário de utilização. |
-| 15 | US08 Registar medidas aplicadas e decisões | Sim | Quarto módulo do produto mínimo. |
-| 16 | US09 Consultar histórico do aluno | Sim | Quinto módulo do produto mínimo; depende das US06 a US08. |
-| 17 | US10 Registar testemunhas e intervenientes | Não | Enriquece a ocorrência e responde ao primeiro cenário; logo após o produto mínimo. |
-| 18 | US11 Acompanhar o cumprimento das medidas | Não | Responde ao segundo cenário; depende da US08. |
-| 19 | US12 Registar e associar encarregados de educação | Não | Necessário para os contactos; fora do produto mínimo. |
-| 20 | US13 Registar contactos com encarregados | Não | Responde ao segundo cenário; depende da US12. |
-| 21 | US14 Agendar reuniões | Não | Útil, mas não bloqueia o fluxo principal. |
-| 22 | US15 Notificações e lembretes dentro da aplicação | Não | Depende das US11 e US14. Proposta de alteração: notificações só dentro da aplicação. |
-| 23 | US16 Relatórios e indicadores | Não | Responde ao terceiro cenário; precisa de dados das sprints anteriores. |
-| 24 | US17 Registo de auditoria (proposta) | Não | Proposta do grupo; só se houver tempo nas últimas sprints. |
+| 1 | US01 Iniciar sessão com palavra-passe | Sim | Base de tudo; sem login não há perfis nem dados protegidos. |
+| 2 | US02 Acesso por perfil | Sim | Segurança mínima obrigatória; depende da US01. |
+| 3 | US03 Gerir turnos, cursos, classes e turmas | Sim | Os alunos precisam de uma turma antes de serem registados. |
+| 4 | US04 Registar alunos | Sim | Necessário para registar ocorrências. |
+| 5 | US05 Consultar e pesquisar alunos | Sim | Completa a gestão de alunos do produto mínimo. |
+| 6 | US06 Registar ocorrência | Sim | Núcleo do problema do coordenador. |
+| 7 | US07 Associar vários alunos a uma ocorrência | Sim | Exigido no produto mínimo e no primeiro cenário de utilização. |
+| 8 | US08 Registar medidas aplicadas e decisões | Sim | Quarto módulo do produto mínimo. |
+| 9 | US09 Consultar histórico do aluno | Sim | Quinto módulo do produto mínimo; depende das US06 a US08. |
+| 10 | US10 Registar testemunhas e intervenientes | Não | Enriquece a ocorrência e responde ao primeiro cenário; logo após o produto mínimo. |
+| 11 | US11 Acompanhar o cumprimento das medidas | Não | Responde ao segundo cenário; depende da US08. |
+| 12 | US12 Registar e associar encarregados de educação | Não | Necessário para os contactos; fora do produto mínimo. |
+| 13 | US13 Registar contactos com encarregados | Não | Responde ao segundo cenário; depende da US12. |
+| 14 | US14 Agendar reuniões | Não | Útil, mas não bloqueia o fluxo principal. |
+| 15 | US15 Notificações e lembretes dentro da aplicação | Não | Depende das US11 e US14. Proposta de alteração: notificações só dentro da aplicação. |
+| 16 | US16 Relatórios e indicadores | Não | Responde ao terceiro cenário; precisa de dados das sprints anteriores. |
+| 17 | US17 Registo de auditoria (proposta) | Não | Proposta do grupo; só se houver tempo nas últimas sprints. |
 
 ## Pedidos propostos, alterados ou rejeitados
 
@@ -63,7 +69,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 
 ## Histórias de utilizador
 
-### #8 US01 Iniciar sessão com palavra-passe
+### US01 Iniciar sessão com palavra-passe
 
 **Como** utilizador registado, **quero** iniciar sessão com palavra-passe, **para** aceder apenas ao que o meu perfil permite.
 
@@ -72,7 +78,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Palavras-passe guardadas com hash
 - [ ] Terminar sessão funciona
 
-### #9 US02 Acesso por perfil
+### US02 Acesso por perfil
 
 **Como** administrador, **quero** atribuir um perfil a cada utilizador (Administrador, Coordenador, Direcção), **para** cada um ver e fazer só o que lhe é permitido.
 
@@ -81,7 +87,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Direcção só consulta e vê relatórios
 - [ ] Acesso negado mostra mensagem clara
 
-### #10 US03 Gerir turnos, cursos, classes e turmas
+### US03 Gerir turnos, cursos, classes e turmas
 
 **Como** administrador, **quero** criar e editar turnos, cursos, classes e turmas, **para** organizar os alunos da instituição.
 
@@ -90,7 +96,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Turma pertence a curso, classe e turno
 - [ ] Campos com etiquetas claras e erros explicativos
 
-### #11 US04 Registar alunos
+### US04 Registar alunos
 
 **Como** coordenador de turno, **quero** registar um aluno com os seus dados e a sua turma, **para** identificar quem está envolvido nas ocorrências.
 
@@ -99,7 +105,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Dados de teste são fictícios
 - [ ] Validação dos campos obrigatórios
 
-### #12 US05 Consultar e pesquisar alunos
+### US05 Consultar e pesquisar alunos
 
 **Como** coordenador de turno, **quero** pesquisar alunos por nome ou turma, **para** encontrar rapidamente o aluno de que preciso.
 
@@ -107,7 +113,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Pesquisa por nome e filtro por turma
 - [ ] Lista adapta-se ao ecrã do telemóvel
 
-### #13 US06 Registar ocorrência
+### US06 Registar ocorrência
 
 **Como** coordenador de turno, **quero** registar uma ocorrência com data, local e descrição detalhada, **para** guardar o que aconteceu.
 
@@ -116,7 +122,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Aparece na lista de ocorrências
 - [ ] Só utilizadores com permissão a registam
 
-### #14 US07 Associar vários alunos a uma ocorrência
+### US07 Associar vários alunos a uma ocorrência
 
 **Como** coordenador de turno, **quero** associar vários alunos à mesma ocorrência, **para** registar discussões que envolvem alunos de turmas diferentes.
 
@@ -124,7 +130,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Seleccionar um ou mais alunos de turmas diferentes
 - [ ] Ocorrência aparece no histórico de cada aluno associado
 
-### #15 US08 Registar medidas aplicadas e decisões
+### US08 Registar medidas aplicadas e decisões
 
 **Como** coordenador de turno, **quero** registar a medida aplicada a cada aluno e a decisão tomada, **para** documentar o que foi decidido.
 
@@ -132,7 +138,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Medida associada a ocorrência e aluno
 - [ ] Data e descrição da medida guardadas
 
-### #16 US09 Consultar histórico do aluno
+### US09 Consultar histórico do aluno
 
 **Como** coordenador de turno, **quero** ver o histórico de ocorrências e medidas de um aluno, **para** acompanhar o percurso disciplinar.
 
@@ -140,7 +146,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Histórico por ordem cronológica
 - [ ] Mostra ocorrências e medidas do aluno
 
-### #17 US10 Registar testemunhas e intervenientes
+### US10 Registar testemunhas e intervenientes
 
 **Como** coordenador de turno, **quero** registar testemunhas e intervenientes de uma ocorrência, **para** ter o contexto completo do que aconteceu.
 
@@ -148,7 +154,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Adicionar professor, funcionário ou aluno com o seu papel
 - [ ] Visível no detalhe da ocorrência
 
-### #18 US11 Acompanhar o cumprimento das medidas
+### US11 Acompanhar o cumprimento das medidas
 
 **Como** coordenador de turno, **quero** marcar o estado de cada medida (pendente, em cumprimento, cumprida), **para** saber se a medida foi cumprida.
 
@@ -156,7 +162,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Estado alterável e com data
 - [ ] Filtro por estado
 
-### #19 US12 Registar e associar encarregados de educação
+### US12 Registar e associar encarregados de educação
 
 **Como** coordenador de turno, **quero** registar encarregados e associá-los aos alunos, **para** saber quem contactar.
 
@@ -164,7 +170,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Um aluno pode ter um ou mais encarregados
 - [ ] Contacto telefónico guardado (fictício)
 
-### #20 US13 Registar contactos com encarregados
+### US13 Registar contactos com encarregados
 
 **Como** coordenador de turno, **quero** registar cada contacto feito com um encarregado, **para** provar que o encarregado foi informado.
 
@@ -172,7 +178,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Contacto com data, meio e resumo
 - [ ] Aparece no histórico do aluno
 
-### #21 US14 Agendar reuniões
+### US14 Agendar reuniões
 
 **Como** coordenador de turno, **quero** agendar reuniões de acompanhamento, **para** organizar o atendimento.
 
@@ -180,7 +186,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Reunião com data, hora, participantes e motivo
 - [ ] Lista das próximas reuniões
 
-### #22 US15 Notificações e lembretes dentro da aplicação
+### US15 Notificações e lembretes dentro da aplicação
 
 **Como** coordenador de turno, **quero** receber lembretes de reuniões e medidas por cumprir, **para** não me esquecer de acompanhamentos.
 
@@ -188,7 +194,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Lembrete visível ao iniciar sessão
 - [ ] Pode ser marcado como lido
 
-### #23 US16 Relatórios e indicadores
+### US16 Relatórios e indicadores
 
 **Como** membro da direcção, **quero** ver o resumo de ocorrências por turma e período, **para** acompanhar a disciplina da escola.
 
@@ -196,7 +202,7 @@ As issues #1 a #7 são técnicas e pertencem à Sprint 1. As histórias seguem p
 - [ ] Resumo por turma e por trimestre
 - [ ] Perfil Direcção só consulta
 
-### #24 US17 Registo de auditoria (proposta)
+### US17 Registo de auditoria (proposta)
 
 **Como** administrador, **quero** ver quem criou ou alterou cada registo e quando, **para** garantir responsabilização e confiança nos dados.
 
