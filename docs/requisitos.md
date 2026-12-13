@@ -1,4 +1,4 @@
-# Requisitos e critérios de aceitação — versão actualizada
+# Requisitos e critérios de aceitação
 
 ## Actores e perfis
 - **Administrador:** gere apenas utilizadores, contas e perfis. Não gere turmas, cursos, turnos, alunos ou ocorrências. Quando precisa de informação estatística, solicita o relatório ao Coordenador.
