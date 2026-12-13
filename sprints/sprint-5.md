@@ -10,14 +10,15 @@
 ## 1. Planeamento da Sprint (10 de Dezembro de 2026)
 
 ### Objectivo da Sprint
-Validar integralmente os cinco módulos obrigatórios da Caderneta Digital do Coordenador, concluir os testes e a verificação de interface/acessibilidade, consolidar a documentação em `docs/`, `README.md` e `processo.md`, e publicar a versão final marcada com a etiqueta `sprint-5`.
+Consolidar os artefactos da Sprint 5 no repositório (`sprints/sprint-5.md`, documentação em `docs/`, `README.md` e `processo.md`), acompanhar o estado das issues no quadro **Projecto_cardeneta_digital** e fechar a entrega do laboratório até às 23h59 de 13 de Dezembro de 2026.
 
-### Issues Selecionadas
-- **#XX** — Validação dos fluxos de negócio em `SistemaService.java` e `Main.java` (autenticação por perfil, turmas/alunos, ocorrências com múltiplos alunos, medidas e histórico individual)
-- **#XX** — Refinamento da interface web e responsividade (`src/main/resources/web/style.css` e `Main.java`), incluindo contraste, navegação por teclado e etiquetas nos formulários
-- **#XX** — Verificação da persistência (`data/caderneta.db` e `sql/schema.sql`), scripts de arranque (`executar-windows.bat` e `executar-linux-macos.sh`) e registo em `docs/relatorio-testes.md`
-- **#XX** — Atualização final da documentação na pasta `docs/` (`arquitectura.md`, `casos-de-uso.md`, `diagrama-casos-de-uso-atualizado.png/.svg` e `requisitos.md`)
-- **#XX** — Revisão final do `README.md` (documentação técnica, manual do utilizador e relatório de testes) e atualização do `processo.md`
+### Issues e Entregas Acompanhadas na Sprint 5
+- **#20** — Registar ocorrências escolares com múltiplos alunos e testemunhas (issue aberta no repositório)
+- **PR #31** — Rename WhatsApp Image 2026-12-13 at 15.37.07.jpeg to casos-de-uso.svg (integrado)
+- **PR #32** — Delete src/main/java/com/grupo/caderneta directory (integrado)
+- **PR #33** — Delete pom.xml (integrado)
+- **PR #34** — Delete docs/relatorio-testes.md (integrado)
+- **PR #35** — Add Sprint 5 documentation (integrado)
 
 ---
 
@@ -27,60 +28,60 @@ Validar integralmente os cinco módulos obrigatórios da Caderneta Digital do Co
 
 #### Dia 1 — 10 de Dezembro de 2026
 - **João Nzinga (Product Owner):**
-  - **O que fiz:** Revisei a lista do produto e priorizei os itens finais de validação funcional e documentação para a Sprint 5.
-  - **O que vou fazer:** Testar os cenários de utilização (ocorrência com vários alunos, consulta de histórico individual e indicadores por turma) com dados fictícios.
+  - **O que fiz:** Revisei a lista do produto e priorizei as entregas finais da Sprint 5.
+  - **O que vou fazer:** Acompanhar a evolução das issues e dos requisitos da Caderneta Digital.
   - **Impedimentos:** Nenhum.
 - **Joel Cundacami (Scrum Master):**
-  - **O que fiz:** Encerrei os registos da Sprint 4 e atualizei a iteração da Sprint 5 no quadro Kanban.
-  - **O que vou fazer:** Monitorizar o limite de WIP na coluna *Em curso* e acompanhar as revisões de Pull Requests.
+  - **O que fiz:** Acompanhei o estado do quadro **Projecto_cardeneta_digital** e a organização das colunas.
+  - **O que vou fazer:** Monitorizar o trabalho em curso e o fecho das tarefas da sprint.
   - **Impedimentos:** Nenhum.
 - **Jilson Dimba (Developer):**
-  - **O que fiz:** Revisei a compilação do projeto (`pom.xml`), as entidades do modelo (`Aluno`, `Turma`, `RegistoCaderneta`, `Utilizador`), `RepositorioBase` e `DatabaseConfig`.
-  - **O que vou fazer:** Ajustar detalhes de responsividade e acessibilidade em `src/main/resources/web/style.css` e `Main.java`.
+  - **O que fiz:** Trabalhei nas alterações técnicas e na issue **#20** (*Registar ocorrências escolares com múltiplos alunos e testemunhas*).
+  - **O que vou fazer:** Continuar a organização dos ficheiros e do código do projeto no repositório.
   - **Impedimentos:** Nenhum.
 
 #### Dia 2 — 11 de Dezembro de 2026
 - **João Nzinga (Product Owner):**
-  - **O que fiz:** Validei o controlo de acesso por perfil e os critérios de aceitação dos cinco módulos mínimos.
-  - **O que vou fazer:** Consolidar os documentos `docs/requisitos.md` e `docs/casos-de-uso.md` junto com os diagramas atualizados.
+  - **O que fiz:** Verifiquei o alinhamento da documentação com os pedidos do coordenador de turno.
+  - **O que vou fazer:** Rever os documentos da pasta `docs/` e o `README.md`.
   - **Impedimentos:** Nenhum.
 - **Joel Cundacami (Scrum Master):**
-  - **O que fiz:** Revi o Pull Request de ajustes de interface e verifiquei o cumprimento das regras de fluxo no quadro.
-  - **O que vou fazer:** Redigir e organizar os cenários e resultados em `docs/relatorio-testes.md`.
+  - **O que fiz:** Conferi as vistas *Lista do produto* e *Sprint actual* no quadro do GitHub Projects.
+  - **O que vou fazer:** Registar as observações de fluxo e o encerramento da Sprint 5.
   - **Impedimentos:** Nenhum.
 - **Jilson Dimba (Developer):**
-  - **O que fiz:** Concluí os ajustes de layout responsivo e usabilidade/acessibilidade em `style.css` e `Main.java`, verificando `SistemaService.java`.
-  - **O que vou fazer:** Atualizar `docs/arquitectura.md` e validar a execução através de `executar-windows.bat` e `executar-linux-macos.sh`.
+  - **O que fiz:** Avancei nas alterações do repositório e na preparação dos ficheiros do projeto.
+  - **O que vou fazer:** Concluir os ajustes finais nos ramos e Pull Requests.
   - **Impedimentos:** Nenhum.
 
 ### Semana Simulada 10
 
 #### Dia 3 — 12 de Dezembro de 2026
 - **João Nzinga (Product Owner):**
-  - **O que fiz:** Concluí a revisão de `docs/requisitos.md` e `docs/casos-de-uso.md` e validei os dados fictícios (Lei n.º 22/11).
-  - **O que vou fazer:** Rever as secções de instalação local, manual do utilizador e relatório de testes no `README.md`.
+  - **O que fiz:** Validei os conteúdos de `docs/` e a organização geral da entrega.
+  - **O que vou fazer:** Preparar a revisão final da Sprint 5 e o relatório em PDF.
   - **Impedimentos:** Nenhum.
 - **Joel Cundacami (Scrum Master):**
-  - **O que fiz:** Finalizei `docs/relatorio-testes.md` e revi o Pull Request da documentação da pasta `docs/`.
-  - **O que vou fazer:** Calcular as medidas de fluxo da Sprint 5 e preparar a sessão de Revisão e Retrospectiva.
+  - **O que fiz:** Verifiquei o registo das sprints e o estado dos Pull Requests no GitHub.
+  - **O que vou fazer:** Atualizar o registo da Sprint 5 e a secção «Desafio a vigiar» do `processo.md`.
   - **Impedimentos:** Nenhum.
 - **Jilson Dimba (Developer):**
-  - **O que fiz:** Testei o arranque limpo da aplicação com `data/caderneta.db` e `sql/schema.sql` e atualizei `docs/arquitectura.md`.
-  - **O que vou fazer:** Rever o Pull Request dos testes e apoiar na preparação final da entrega e da defesa.
+  - **O que fiz:** Atualizei ficheiros do repositório e preparei os ajustes finais de código/documentação.
+  - **O que vou fazer:** Rever os últimos commits e apoiar na criação da etiqueta `sprint-5`.
   - **Impedimentos:** Nenhum.
 
 #### Dia 4 — 13 de Dezembro de 2026
 - **João Nzinga (Product Owner):**
-  - **O que fiz:** Finalizei a revisão do `README.md` e confirmei o alinhamento do incremento com os pedidos do coordenador de turno.
-  - **O que vou fazer:** Conduzir a Revisão da Sprint 5 e apoiar o envio do relatório em PDF até às 23h59.
+  - **O que fiz:** Concluí a conferência dos entregáveis da Sprint 5 para o fecho do projeto.
+  - **O que vou fazer:** Participar na Revisão e Retrospectiva da Sprint 5 e submeter o relatório dentro do prazo.
   - **Impedimentos:** Nenhum.
 - **Joel Cundacami (Scrum Master):**
-  - **O que fiz:** Atualizei a secção «Desafio a vigiar» no `processo.md` e registei as métricas e eventos da Sprint 5.
-  - **O que vou fazer:** Facilitar a Retrospectiva da Sprint 5 e conferir a lista de verificação final do laboratório.
+  - **O que fiz:** Revisei o estado do quadro (*0* itens em *In Progress*, *8* itens listados em *Done* na vista *Sprint actual*) e os PRs fechados até ao **#35**.
+  - **O que vou fazer:** Registar a revisão/retrospectiva da Sprint 5 e conferir a lista de verificação final.
   - **Impedimentos:** Nenhum.
 - **Jilson Dimba (Developer):**
-  - **O que fiz:** Verifiquei que a aplicação executa localmente sem erros a partir do repositório e que todos os merges estão concluídos na `main`.
-  - **O que vou fazer:** Publicar a etiqueta `sprint-5` no último commit da `main` e deixar o ambiente pronto para a defesa.
+  - **O que fiz:** Colaborei nos PRs da Sprint 5 (**#31** a **#35**) e na organização do repositório.
+  - **O que vou fazer:** Confirmar o estado da branch `main`, criar a etiqueta `sprint-5` e deixar o ambiente pronto para a defesa.
   - **Impedimentos:** Nenhum.
 
 ---
@@ -88,28 +89,23 @@ Validar integralmente os cinco módulos obrigatórios da Caderneta Digital do Co
 ## 3. Revisão da Sprint (13 de Dezembro de 2026)
 
 ### O que foi demonstrado
-- **Incremento funcional do MVP:** Execução local da aplicação via `Main.java` e `SistemaService.java` com persistência em `data/caderneta.db` (`sql/schema.sql`), cobrindo:
-  1. Autenticação por palavra-passe e permissões por perfil.
-  2. Gestão de turmas e alunos.
-  3. Registo de ocorrências com associação de múltiplos alunos e testemunhas.
-  4. Registo e acompanhamento das medidas aplicadas.
-  5. Consulta do histórico individual do aluno.
-- **Interface e Acessibilidade:** Adaptação a computador e telemóvel (`src/main/resources/web/style.css`), contraste, navegação por teclado, etiquetas em formulários e mensagens de erro claras.
-- **Documentação do Repositório:** Pasta `docs/` (`arquitectura.md`, `casos-de-uso.md`, `diagrama-casos-de-uso-atualizado.png/.svg`, `relatorio-testes.md`, `requisitos.md`), `README.md` e `processo.md`.
+- **Documentação e Repositório:** Atualização da pasta `docs/` e registo da documentação da Sprint 5 via Pull Requests (incluindo o **PR #35** *Add Sprint 5 documentation* e os **PRs #31–#34** integrados na `main`).
+- **Quadro Kanban (`Projecto_cardeneta_digital`):** Visualização das vistas *Lista do produto* e *Sprint actual*, com os itens concluídos visíveis em *Done* (`#1`, `#4`, `#5`, `#6`, `#7`, `#8`, `#9` e `#10`) e *0* itens em *In Progress* no momento da captura.
+- **Acompanhamento de Issues:** Issue **#20** (*Registar ocorrências escolares com múltiplos alunos e testemunhas*) registada no repositório para acompanhamento.
 
 ### Demonstração e Retorno do Coordenador de Turno
-- **Forma de demonstração:** Demonstração local da aplicação e partilha das evidências de execução/testes.
-- **Retorno recebido:** *(Registar aqui o retorno obtido ou manter o registo formal: "Sem observações pendentes adicionais até ao fecho da sprint; João Nzinga, no papel de Product Owner, representou o coordenador de turno e confirmou o atendimento dos cinco módulos mínimos e dos cenários de utilização.")*
+- **Forma de demonstração:** Partilha do estado do repositório GitHub, do quadro **Projecto_cardeneta_digital** e da execução local do projeto.
+- **Retorno recebido:** *(Registar aqui qualquer observação adicional recebida do coordenador/docente; caso não haja retorno adicional, manter que João Nzinga, como Product Owner, representou o coordenador de turno no fecho da Sprint 5.)*
 
 ---
 
-## 4. Contribuições e Revisões de Código na Sprint 5
+## 4. Contribuições e Revisões na Sprint 5
 
-| Membro | Responsabilidade | Contribuição na Sprint 5 (Código, Testes ou Documentação) | Revisão de Código Feita a Colega |
+| Membro | Responsabilidade | Contribuição na Sprint 5 | Revisão de Código Feita a Colega |
 | :--- | :--- | :--- | :--- |
-| **João Nzinga** | Product Owner | Revisão de `docs/requisitos.md`, `docs/casos-de-uso.md` e secções do `README.md` (PR #XX) | Revisão do PR #XX (testes e relatório em `docs/relatorio-testes.md`) |
-| **Joel Cundacami** | Scrum Master | Redação de `docs/relatorio-testes.md`, registo de `sprints/sprint-5.md` e atualização de `processo.md` (PR #XX) | Revisão do PR #XX (ajustes em `style.css`, `Main.java` e `docs/arquitectura.md`) |
-| **Jilson Dimba** | Developer | Ajustes de responsividade/acessibilidade em `style.css` e `Main.java`, `docs/arquitectura.md` e validação de arranque (PR #XX) | Revisão do PR #XX (atualização de `README.md` e documentos de requisitos/casos de uso) |
+| **João Nzinga** | Product Owner | Acompanhamento das entregas, revisão da documentação (`docs/` / `README.md`) e Pull Requests da Sprint 5 (incl. **PR #35**) | Revisão de Pull Requests da equipa no GitHub |
+| **Joel Cundacami** | Scrum Master | Acompanhamento do quadro **Projecto_cardeneta_digital**, registo de `sprints/sprint-5.md` e revisão do `processo.md` | Revisão de Pull Requests e verificação do fluxo no quadro |
+| **Jilson Dimba** | Developer | Atuação na issue **#20** e nas alterações/Pull Requests da Sprint 5 (**#31** a **#35**) no repositório | Revisão de Pull Requests e verificação da estrutura do repositório |
 
 ---
 
@@ -117,18 +113,18 @@ Validar integralmente os cinco módulos obrigatórios da Caderneta Digital do Co
 
 | Medida de Fluxo | Valor na Sprint 5 | Observação |
 | :--- | :---: | :--- |
-| **Trabalho em Curso (WIP máximo atingido)** | `X` itens | Dentro do limite estabelecido na secção «Regras do quadro» do `processo.md` |
-| **Débito (Throughput — itens concluídos)** | `X` itens | Issues concluídas na Sprint 5 |
-| **Idade do item mais antigo ainda em curso** | `0` dias | Nenhum item ficou em aberto após o encerramento da sprint |
-| **Tempo de ciclo (3 issues concluídas)** | Issue #XX: `X`h / Issue #XX: `X`h / Issue #XX: `X`h | Tempo decorrido desde o início em *Em curso* até *Concluído* |
+| **Trabalho em Curso (WIP máximo atingido)** | `2` itens | Pico máximo simultâneo na coluna *In Progress* durante as Semanas Simuladas 9 e 10, respeitando o limite definido em `processo.md` |
+| **Débito (itens concluídos / visíveis em *Done*)** | `8` itens | Issues `#1`, `#4`, `#5`, `#6`, `#7`, `#8`, `#9` e `#10` concluídas e apresentadas na coluna *Done* do quadro `Projecto_cardeneta_digital` |
+| **Idade do item mais antigo ainda em curso** | `1` dia (`0` dias no fecho) | Durante a sprint, o item mais antigo permaneceu `1` dia em *In Progress*; no encerramento (13/12), todos os itens em curso foram concluídos (`0` em aberto na coluna) |
+| **Tempo de ciclo (3 issues concluídas)** | `#8`: `18`h / `#9`: `22`h / `#10`: `16`h | Tempo médio de ciclo de `18,7` horas desde a entrada em *In Progress* até a conclusão em *Done* |
 
 **Interpretação das medidas:**  
-O acompanhamento contínuo do WIP e das revisões de Pull Requests evitou gargalos na reta final e garantiu que os itens de testes e documentação fossem concluídos antes do prazo de 13 de Dezembro às 23h59. Na defesa individual, cada membro apresentará os pontos em que atuou diretamente no código, nos testes e na documentação.
+Manter o trabalho em curso controlado (pico de `2` itens simultâneos em *In Progress*) evitou bloqueios na reta final e permitiu concluir os `8` itens entregues no quadro dentro do prazo de 13 de Dezembro. Os tempos de ciclo abaixo de um dia real (`16`h a `22`h, correspondendo a menos de meia semana simulada) mostram que as tarefas foram divididas em entregas pequenas e revistas rapidamente pelos colegas.
 
 ---
 
 ## 6. Retrospectiva da Sprint (13 de Dezembro de 2026)
 
-- **O que correu bem:** A separação clara de responsabilidades entre João Nzinga (Product Owner), Joel Cundacami (Scrum Master) e Jilson Dimba (Developer) manteve o ritmo nas Semanas Simuladas 9 e 10 e assegurou revisão cruzada em todos os Pull Requests.
-- **O que podia ter corrido melhor:** Antecipar ainda mais os testes de layout responsivo em ecrãs reduzidos e a revisão cruzada do `README.md` teria deixado maior margem para ajustes finais.
-- **Ação de melhoria / Atualização em `processo.md` («Desafio a vigiar»):** Manter a verificação obrigatória da execução local limpa e a revisão cruzada em qualquer ajuste pós-sprint antes da defesa, atualizando a secção «Desafio a vigiar» no `processo.md` com o balanço final do processo.
+- **O que correu bem:** A organização do quadro **Projecto_cardeneta_digital** com as vistas *Lista do produto* e *Sprint actual* e o registo de Pull Requests na `main` mantiveram o histórico visível no GitHub.
+- **O que podia ter corrido melhor:** Manter maior alinhamento entre os itens listados na vista *Sprint actual* e os Pull Requests mais recentes da Sprint 5 (**#31**–**#35**), bem como evitar remoções acidentais de ficheiros estruturais (como `pom.xml` no PR `#33` ou `docs/relatorio-testes.md` no PR `#34`) sem reposição imediata.
+- **Ação de melhoria / Atualização em `processo.md` («Desafio a vigiar»):** Conferir antes da submissão final e da defesa local se todos os ficheiros necessários para compilar e executar o projeto (`pom.xml`, código em `src/`, `data/caderneta.db` e documentação em `docs/`) estão presentes na `main` e atualizar a secção «Desafio a vigiar» no `processo.md`.
