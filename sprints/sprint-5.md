@@ -12,8 +12,8 @@
 ### Objectivo da Sprint
 Consolidar os artefactos da Sprint 5 no repositório (`sprints/sprint-5.md`, documentação em `docs/`, `README.md` e `processo.md`), acompanhar o estado das issues no quadro **Projecto_cardeneta_digital** e fechar a entrega do laboratório até às 23h59 de 13 de Dezembro de 2026.
 
-### Issues e Entregas Acompanhadas na Sprint 5
-- **#20** — Registar ocorrências escolares com múltiplos alunos e testemunhas (issue aberta no repositório)
+### Issues e Entregas Acompanhadas na Sprint 5 (Pull Request-PR)
+- **PR #20** — Registar ocorrências escolares com múltiplos alunos e testemunhas (issue aberta no repositório)
 - **PR #31** — Rename WhatsApp Image 2026-12-13 at 15.37.07.jpeg to casos-de-uso.svg (integrado)
 - **PR #32** — Delete src/main/java/com/grupo/caderneta directory (integrado)
 - **PR #33** — Delete pom.xml (integrado)
