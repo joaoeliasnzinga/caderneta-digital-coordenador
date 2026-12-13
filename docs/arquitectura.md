@@ -1,6 +1,6 @@
 # Arquitectura da aplicação
 
-A aplicação está organizada por responsabilidades, mantendo o fluxo simples para uma equipa que está a aprender Java e JDBC.
+A aplicação está organizada por responsabilidades, mantendo o fluxo simples para uma equipa que está a aprender Java.
 
 1. **Interface web:** HTML gerado pelo servidor e CSS responsivo. Os formulários enviam pedidos HTTP.
 2. **Main:** inicia o servidor HTTP, identifica a sessão, aplica verificações de perfil e encaminha cada pedido.
